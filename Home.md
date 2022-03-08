@@ -1,20 +1,7 @@
 ---
-title: "HSM_9_35"
-output: rmarkdown::html_vignette
-vignette: >
-  %\VignetteIndexEntry{HSM_9_35}
-  %\VignetteEncoding{UTF-8}
-  %\VignetteEngine{knitr::rmarkdown}
-editor_options: 
-  chunk_output_type: console
+
 ---
 
-```{r, include = FALSE}
-knitr::opts_chunk$set(
-  collapse = TRUE,
-  comment = "#>"
-)
-```
 
 The 2010 Highway Safety Manual (HSM) Section 9-35 Site Specific Empirical Bayes (EB) Analysis is included in version 1.0 of HSM package. The vignette provides instructions to use the section 9-35 "HSM_9_35" and "spf" functions.
 
